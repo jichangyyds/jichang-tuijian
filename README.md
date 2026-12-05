@@ -51,6 +51,12 @@ _这一节记录本版相对上一版的变化。_
 
 _相关：[编辑推荐位](#top)、[机场清单](#list)_
 
+**2026-12-05 价格核对**（核对范围：清单与推荐位里的最低月付、优惠码、用码后价格，与本站价格记录逐行比对；没有逐家重开官网，实测数据没有重测）：
+
+- 跨界云最低月付 ¥20 → **¥23.9**（本站 2026-12-02 记录），`kuajie` 券后 ¥16.00 → **¥19.12**，从主流性价比档移到高价专线档。
+- 其余各行的最低月付与用码后价格未发现不一致。
+- 订阅链接排行榜按当前顺序更新，新增 WgetCloud。
+
 与 2026-08-11 版相比（本版 2026-10-27）：
 
 - **新增收录 9 家**：[大佬云](https://www.jichangyyds.com/brands/dalaoyun/)（最低月付 ¥23）、[灵猫网络](https://www.jichangyyds.com/brands/lingmao/)（最低月付 ¥25）、[榴莲云](https://www.jichangyyds.com/brands/liulianyun/)（最低月付 ¥24）、[闪电鼠](https://www.jichangyyds.com/brands/shandianshu/)（最低月付 ¥22）、[环球梯](https://www.jichangyyds.com/brands/huanqiuti/)（最低月付 ¥23）、[神行加速](https://www.jichangyyds.com/brands/shenxingjiasu/)（最低月付 ¥23）、[云界线](https://www.jichangyyds.com/brands/yunjiexian/)（最低月付 ¥25）、[拼好连](https://www.jichangyyds.com/brands/pinhaolian/)（最低月付 ¥19.9）、[极速Cloud](https://www.jichangyyds.com/brands/jisucloud/)（最低月付 ¥30）。
@@ -99,7 +105,7 @@ _相关：[机场清单](#list)、[纯价格表](https://www.jichangyyds.com/ran
 
 | 机场品牌 | 最低月付 | 优惠码 | 用码后 | 下一步 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | ¥20 | `kuajie` | **¥16.00** | [查看档案](https://www.jichangyyds.com/brands/kuajieyun/) · [去购买](https://www.jichangyyds.com/go/kuajieyun/) | `订阅` |
+| 🥇 [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | ¥23.9 | `kuajie` | **¥19.12** | [查看档案](https://www.jichangyyds.com/brands/kuajieyun/) · [去购买](https://www.jichangyyds.com/go/kuajieyun/) | `订阅` |
 | 🥈 [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | ¥27 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/weifengwangluo/) · [去购买](https://www.jichangyyds.com/go/weifengwangluo/) |  |
 | 🥉 [飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | ¥25 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/feimaoyun/) · [去购买](https://www.jichangyyds.com/go/feimaoyun/) | `实测` |
 
@@ -158,7 +164,7 @@ _相关：[机场清单](#list)、[专题榜单](#topics)_
 | 预算有限、先试水 | [edgenova](https://www.jichangyyds.com/brands/edgenova/)、[可信云](https://www.jichangyyds.com/brands/kexinyun/)、[快狸](https://www.jichangyyds.com/brands/kuaili/) | 预算有限：先核超额后的限速规则。 [便宜机场推荐](https://www.jichangyyds.com/topics/cheap/) |
 | 要稳定、晚高峰不卡 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/)、[微风网络](https://www.jichangyyds.com/brands/weifengwangluo/)、[飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | 晚间使用：对照固定节点的昼夜表现。 [晚高峰稳定机场推荐](https://www.jichangyyds.com/topics/peak-hour/) |
 | 要内网专线（IPLC / IEPL） | [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/)、[飞猫云](https://www.jichangyyds.com/brands/feimaoyun/)、[极速Cloud](https://www.jichangyyds.com/brands/jisucloud/) | 关注专线：先辨线路架构而非只认名称。 [专线机场推荐](https://www.jichangyyds.com/topics/dedicated-line/) |
-| 用 ChatGPT / Claude 等 AI 工具 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/)、[微风网络](https://www.jichangyyds.com/brands/weifengwangluo/)、[飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | AI对话：查额度重置与剩余能否结转。 [ChatGPT 机场推荐](https://www.jichangyyds.com/topics/chatgpt/) |
+| 用 ChatGPT / Claude 等 AI 工具 | 先看官方支持地区名单 | 以各服务官方公布的支持地区与条款为准。 [AI 服务支持地区与现状](https://www.jichangyyds.com/topics/chatgpt/) |
 | 看 Netflix / Disney+ 等流媒体 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/)、[微风网络](https://www.jichangyyds.com/brands/weifengwangluo/)、[飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | 视频观看：按画质核对可用带宽。 [流媒体解锁机场推荐](https://www.jichangyyds.com/topics/streaming/) |
 | 打游戏、要低延迟 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/)、[微风网络](https://www.jichangyyds.com/brands/weifengwangluo/)、[飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | 游戏连接：把丢包情况列入检查项。 [游戏低延迟机场推荐](https://www.jichangyyds.com/topics/gaming/) |
 | 苹果手机用小火箭 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/)、[微风网络](https://www.jichangyyds.com/brands/weifengwangluo/)、[飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | 小火箭：确认服务是否支持对应客户端。 [Shadowrocket 机场推荐](https://www.jichangyyds.com/topics/shadowrocket/) |
@@ -350,14 +356,13 @@ _相关：[订阅链接排行榜](#sub)、[跑路名单](#risk)_
 >
 > ⚠️ **光年梯**：该机场 2026-04-09 公告已关闭通用订阅链接、暂不支持第三方开源客户端（Clash / v2rayN / Shadowrocket 等），需改用其自研客户端，登录识别码为 guangnianti。截至 2026-07-31 本站复核，未见解除该限制的新公告。如果你依赖第三方客户端，下单前请先向其客服确认订阅链接是否已恢复。
 
-### 主流性价比（11 家）
+### 主流性价比（10 家）
 
 | 机场品牌 | 最低月付 | 优惠码 | 用码后 | 下一步 | 标签 |
 | --- | --- | --- | --- | --- | --- |
 | [无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/) ⚠️ | ¥19 | `wuyou666` | —— | [查看档案](https://www.jichangyyds.com/brands/wuyoulianjie/) · [去购买](https://www.jichangyyds.com/go/wuyoulianjie/) |  |
 | [唯兔云](https://www.jichangyyds.com/brands/weituyun/) | ¥19.9 | `rabbit` | **¥17.91** | [查看档案](https://www.jichangyyds.com/brands/weituyun/) · [去购买](https://www.jichangyyds.com/go/weituyun/) | `实测` |
 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) ⚠️ | ¥19.9 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/pinhaolian/) · [去购买](https://www.jichangyyds.com/go/pinhaolian/) | `订阅` `新收录` |
-| [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | ¥20 | `kuajie` | **¥16.00** | [查看档案](https://www.jichangyyds.com/brands/kuajieyun/) · [去购买](https://www.jichangyyds.com/go/kuajieyun/) | `订阅` |
 | [暮光加速](https://www.jichangyyds.com/brands/muguang/) | ¥20 | `mm88` | —— | [查看档案](https://www.jichangyyds.com/brands/muguang/) · [去购买](https://www.jichangyyds.com/go/muguang/) |  |
 | [一翻云](https://www.jichangyyds.com/brands/yifanyun/) ⚠️ | ¥20 | `1FLYYUN` | **¥18.00** | [查看档案](https://www.jichangyyds.com/brands/yifanyun/) · [去购买](https://www.jichangyyds.com/go/yifanyun/) | `实测` |
 | [二猫云](https://www.jichangyyds.com/brands/ermaoyun/) | ¥20 | `ermao888` | —— | [查看档案](https://www.jichangyyds.com/brands/ermaoyun/) · [去购买](https://www.jichangyyds.com/go/ermaoyun/) | `实测` |
@@ -376,13 +381,14 @@ _相关：[订阅链接排行榜](#sub)、[跑路名单](#risk)_
 >
 > ⚠️ **U1S1** 的折后价有适用条件：U1S1 是**新人特惠** 85 折，老用户不适用；官方注明「96 年包不适用」
 
-### 高价专线档（18 家）
+### 高价专线档（19 家）
 
 | 机场品牌 | 最低月付 | 优惠码 | 用码后 | 下一步 | 标签 |
 | --- | --- | --- | --- | --- | --- |
 | [大佬云](https://www.jichangyyds.com/brands/dalaoyun/) | ¥23 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/dalaoyun/) · [去购买](https://www.jichangyyds.com/go/dalaoyun/) | `新收录` |
 | [环球梯](https://www.jichangyyds.com/brands/huanqiuti/) | ¥23 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/huanqiuti/) · [去购买](https://www.jichangyyds.com/go/huanqiuti/) | `新收录` |
 | [神行加速](https://www.jichangyyds.com/brands/shenxingjiasu/) | ¥23 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/shenxingjiasu/) · [去购买](https://www.jichangyyds.com/go/shenxingjiasu/) | `新收录` |
+| [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | ¥23.9 | `kuajie` | **¥19.12** | [查看档案](https://www.jichangyyds.com/brands/kuajieyun/) · [去购买](https://www.jichangyyds.com/go/kuajieyun/) | `订阅` |
 | [闪跃](https://www.jichangyyds.com/brands/shanyue/) | ¥24 | `shanyue` | —— | [查看档案](https://www.jichangyyds.com/brands/shanyue/) · [去购买](https://www.jichangyyds.com/go/shanyue/) |  |
 | [隐形人](https://www.jichangyyds.com/brands/yinxingren/) | ¥24 | `yxr888` | —— | [查看档案](https://www.jichangyyds.com/brands/yinxingren/) · [去购买](https://www.jichangyyds.com/go/yinxingren/) |  |
 | [榴莲云](https://www.jichangyyds.com/brands/liulianyun/) | ¥24 | `ll88` | —— | [查看档案](https://www.jichangyyds.com/brands/liulianyun/) · [去购买](https://www.jichangyyds.com/go/liulianyun/) | `新收录` |
@@ -419,9 +425,10 @@ _相关：[订阅口径](#subcaliber)、[导入订阅](#import)_
 
 | 名次 | 品牌 | 一句话 | 下一步 |
 | --- | --- | --- | --- |
-| 1 | 灯塔 CLOUD | 本站主推 · 提供订阅链接 · 季付三档，线路三线 IEPL | [去购买](https://www.jichangyyds.com/go/dengta/) |
-| 2 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | 提供订阅链接 · 月付四档，最低 ¥19.9 起 | [去购买](https://www.jichangyyds.com/go/pinhaolian/) |
-| 3 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | 提供订阅链接 · 支持第三方客户端 · 月付 ¥20 起 | [去购买](https://www.jichangyyds.com/go/kuajieyun/) |
+| 1 | WgetCloud | 站长主推 · 提供订阅链接 · 只有季付和年付，没有月付 · 季付 ¥357 起 | [看套餐与依据](https://www.jichangyyds.com/dingyue/) |
+| 2 | 灯塔 CLOUD | 提供订阅链接 · 季付三档，线路三线 IEPL | [去购买](https://www.jichangyyds.com/go/dengta/) |
+| 3 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) | 提供订阅链接 · 月付四档，最低 ¥19.9 起 | [去购买](https://www.jichangyyds.com/go/pinhaolian/) |
+| 4 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | 提供订阅链接 · 支持第三方客户端 · 月付 ¥23.9 起 | [去购买](https://www.jichangyyds.com/go/kuajieyun/) |
 
 排序是编辑决定的，含合作关系，不是按价格、速度或打分算出来的；本页没有测速，也没有评分。完整排行与依据：[订阅链接排行榜](https://www.jichangyyds.com/dingyue/)。
 
