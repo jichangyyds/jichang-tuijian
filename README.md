@@ -2,7 +2,7 @@
 
 > 精选 **16** 家机场，**全部完成晚高峰实测**（865 个节点）。
 > 另附 **2** 家风险名单公开标注。
-> 数据来源：[机场YYDS](https://www.jichangyyds.com/) · 更新于 2026-10-27
+> 数据来源：[机场YYDS](https://www.jichangyyds.com/) · 更新于 2026-12-05
 
 我们不做「收录一百家」的清单。市面上流传的机场清单动辄上百家，其中大量条目
 连独立官网都查不到——没有可核实的信息还要写评测，那是编。
@@ -17,12 +17,12 @@
 
 ---
 
-[![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--10--27-2f7bea)](https://www.jichangyyds.com/) [![收录机场](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E6%9C%BA%E5%9C%BA-36%20%E5%AE%B6-1fa37a)](https://www.jichangyyds.com/rank/) [![晚高峰实测](https://img.shields.io/badge/%E6%99%9A%E9%AB%98%E5%B3%B0%E5%AE%9E%E6%B5%8B-16%20%E5%AE%B6-6f56d9)](https://www.jichangyyds.com/testing-method/) [![主站](https://img.shields.io/badge/%E4%B8%BB%E7%AB%99-jichangyyds.com-2f7bea)](https://www.jichangyyds.com/)
+[![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--05-2f7bea?style=flat-square)](https://www.jichangyyds.com/) [![收录机场](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E6%9C%BA%E5%9C%BA-36%20%E5%AE%B6-1fa37a?style=flat-square)](https://www.jichangyyds.com/rank/) [![晚高峰实测](https://img.shields.io/badge/%E6%99%9A%E9%AB%98%E5%B3%B0%E5%AE%9E%E6%B5%8B-16%20%E5%AE%B6-6f56d9?style=flat-square)](https://www.jichangyyds.com/testing-method/) [![主站](https://img.shields.io/badge/%E4%B8%BB%E7%AB%99-jichangyyds.com-2f7bea?style=flat-square)](https://www.jichangyyds.com/) [![实测节点](https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E8%8A%82%E7%82%B9-865-6f56d9?style=flat-square)](#tests) [![风险名单](https://img.shields.io/badge/%E9%A3%8E%E9%99%A9%E5%90%8D%E5%8D%95-2%20%E5%AE%B6-d1342f?style=flat-square)](#risk)
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg">
-    <img src="images/banner.svg" alt="机场推荐 2026 · 按预算、线路、用途选机场" width="100%">
+    <source media="(max-width: 600px)" srcset="assets/banner-m.png">
+    <img src="assets/banner.png" alt="机场推荐 2026 · 按预算、线路、用途选机场 · 收录 36 家 · 晚高峰实测 16 家 · 实测节点 865 个 · 更新 2026-12-05" width="100%">
   </picture>
 </p>
 
@@ -45,11 +45,13 @@
 ---
 
 <a id="update"></a>
-## 更新日志
+<a id="更新日志"></a>
+
+## 📢 更新日志
 
 _这一节记录本版相对上一版的变化。_
 
-_相关：[编辑推荐位](#top)、[机场清单](#list)_
+<sub>↪ 相关：[编辑推荐位](#top)、[机场清单](#list)</sub>
 
 **2026-12-05 价格核对**（核对范围：清单与推荐位里的最低月付、优惠码、用码后价格，与本站价格记录逐行比对；没有逐家重开官网，实测数据没有重测）：
 
@@ -57,7 +59,8 @@ _相关：[编辑推荐位](#top)、[机场清单](#list)_
 - 其余各行的最低月付与用码后价格未发现不一致。
 - 订阅链接排行榜按当前顺序更新，新增 WgetCloud。
 
-与 2026-08-11 版相比（本版 2026-10-27）：
+<details>
+<summary>与 2026-08-11 版相比（本版 2026-10-27）：</summary>
 
 - **新增收录 9 家**：[大佬云](https://www.jichangyyds.com/brands/dalaoyun/)（最低月付 ¥23）、[灵猫网络](https://www.jichangyyds.com/brands/lingmao/)（最低月付 ¥25）、[榴莲云](https://www.jichangyyds.com/brands/liulianyun/)（最低月付 ¥24）、[闪电鼠](https://www.jichangyyds.com/brands/shandianshu/)（最低月付 ¥22）、[环球梯](https://www.jichangyyds.com/brands/huanqiuti/)（最低月付 ¥23）、[神行加速](https://www.jichangyyds.com/brands/shenxingjiasu/)（最低月付 ¥23）、[云界线](https://www.jichangyyds.com/brands/yunjiexian/)（最低月付 ¥25）、[拼好连](https://www.jichangyyds.com/brands/pinhaolian/)（最低月付 ¥19.9）、[极速Cloud](https://www.jichangyyds.com/brands/jisucloud/)（最低月付 ¥30）。
 - 最低月付变化：无。
@@ -65,17 +68,21 @@ _相关：[编辑推荐位](#top)、[机场清单](#list)_
 - 「用码后」一列的口径：只在码对所有人可用、且在有效期内才显示折后价；「——」表示没有码，或码仅限新用户 / 续费用户，或已过期。本版有 15 家的码属于后两种情形，不再显示折后价。
 - 风险名单：2 家；晚高峰实测：16 家、865 个节点。
 
-**[⬆ 回到目录](#toc)**
+</details>
+
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="checklist"></a>
-## 买之前先核对这 6 件事
+<a id="买之前先核对这-6-件事"></a>
+
+## ✅ 买之前先核对这 6 件事
 
 _下单前的六项自查，给第一次买的人看。_
 
-_相关：[跑路名单](#risk)、[订阅口径](#subcaliber)_
+<sub>↪ 相关：[跑路名单](#risk)、[订阅口径](#subcaliber)</sub>
 
 1. **线路比流量更重要。** 套餐的额度没有回答线路怎样连接，也不能保证你常用时段仍有相同表现，比较时要把架构与晚高峰记录一并看。先确认你需要的使用时间和连接连续性，再读流量上限，别让一张大额度价目表替这些问题作答案。
 
@@ -89,7 +96,7 @@ _相关：[跑路名单](#risk)、[订阅口径](#subcaliber)_
 
 6. **看清流量倍率和设备数。** 倍率影响额度怎样扣除，上传也计入使用量，设备上限则要按对应套餐条款另读，不能只看流量总数。还应分清额度重置时间、能否结转和超额后如何处理，结合[倍率与套餐的阅读说明](https://www.jichangyyds.com/blog/liuliang-beilv-taocan/)核对，不把付款期限当作全部使用规则。
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
@@ -99,28 +106,36 @@ _相关：[跑路名单](#risk)、[订阅口径](#subcaliber)_
 
 _编辑决定的三个推荐位，含合作关系，不是实测排名。_
 
-_相关：[机场清单](#list)、[纯价格表](https://www.jichangyyds.com/rank/#price)_
+<sub>↪ 相关：[机场清单](#list)、[纯价格表](https://www.jichangyyds.com/rank/#price)</sub>
 
 > 以下三个位置是**编辑决定的推荐位，含合作关系**，不是按价格或实测算出来的排名；纯价格排序见[完整价格表](https://www.jichangyyds.com/rank/#price)。
 
+<p align="center">
+<a href="https://www.jichangyyds.com/brands/kuajieyun/"><img src="assets/card-kuajie.png" width="260" alt="推荐位 1：跨界云，最低月付 ¥23.9，轻云 160GB / 月，含合作关系"></a>
+<a href="https://www.jichangyyds.com/brands/weifengwangluo/"><img src="assets/card-weifeng.png" width="260" alt="推荐位 2：微风网络，最低月付 ¥27，乘风 200GB / 月，含合作关系"></a>
+<a href="https://www.jichangyyds.com/brands/feimaoyun/"><img src="assets/card-feimao.png" width="260" alt="推荐位 3：飞猫云，最低月付 ¥25，星耀版 150GB / 月，含合作关系"></a>
+</p>
+
 | 机场品牌 | 最低月付 | 优惠码 | 用码后 | 下一步 | 标签 |
-| --- | --- | --- | --- | --- | --- |
+| :--- | ---: | :---: | ---: | :--- | :--- |
 | 🥇 [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) | ¥23.9 | `kuajie` | **¥19.12** | [查看档案](https://www.jichangyyds.com/brands/kuajieyun/) · [去购买](https://www.jichangyyds.com/go/kuajieyun/) | `订阅` |
 | 🥈 [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/) | ¥27 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/weifengwangluo/) · [去购买](https://www.jichangyyds.com/go/weifengwangluo/) |  |
 | 🥉 [飞猫云](https://www.jichangyyds.com/brands/feimaoyun/) | ¥25 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/feimaoyun/) · [去购买](https://www.jichangyyds.com/go/feimaoyun/) | `实测` |
 
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="howto"></a>
-## 怎么用这份清单
+<a id="怎么用这份清单"></a>
+
+## 🧭 怎么用这份清单
 
 _选机场的三步顺序。_
 
-_相关：[按用途速查](#pick)、[机场清单](#list)_
+<sub>↪ 相关：[按用途速查](#pick)、[机场清单](#list)</sub>
 
 选机场只有三步，顺序不要反：
 
@@ -130,12 +145,14 @@ _相关：[按用途速查](#pick)、[机场清单](#list)_
 
 完整方法论：[2026 机场推荐排行榜](https://www.jichangyyds.com/rank/) · [档位与线路横向对比](https://www.jichangyyds.com/compare/)
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
-## 价格档位速查
+<a id="价格档位速查"></a>
+
+## 💰 价格档位速查
 
 | 档位 | 价格区间 | 典型线路 | 适合谁 |
 | --- | --- | --- | --- |
@@ -145,17 +162,19 @@ _相关：[按用途速查](#pick)、[机场清单](#list)_
 
 延伸阅读：[IPLC、IEPL、中转、直连有什么区别](https://www.jichangyyds.com/blog/iplc-iepl-zhongzhuan-zhilian/)
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="pick"></a>
-## 30 秒速查：按用途选
+<a id="30-秒速查按用途选"></a>
+
+## ⚡ 30 秒速查：按用途选
 
 _按需求找候选；候选来自各专题页。_
 
-_相关：[机场清单](#list)、[专题榜单](#topics)_
+<sub>↪ 相关：[机场清单](#list)、[专题榜单](#topics)</sub>
 
 候选由中央库按各专题的筛选条件现算，顺序含编辑推荐位、不是实测排名；每个专题页写明了入选理由。
 
@@ -172,17 +191,19 @@ _相关：[机场清单](#list)、[专题榜单](#topics)_
 | 想先免费试用 | [edgenova](https://www.jichangyyds.com/brands/edgenova/)、[可信云](https://www.jichangyyds.com/brands/kexinyun/)、[快狸](https://www.jichangyyds.com/brands/kuaili/) | 先试用：查是否提供试用及退款约定。 [免费试用机场推荐](https://www.jichangyyds.com/topics/trial/) |
 | 想找优惠码 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/)、[一翻云](https://www.jichangyyds.com/brands/yifanyun/)、[极速Cloud](https://www.jichangyyds.com/brands/jisucloud/) | 使用优惠：连同付款周期核对套餐限制。 [机场优惠码推荐](https://www.jichangyyds.com/topics/coupon/) |
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="clients"></a>
-## 客户端怎么选
+<a id="客户端怎么选"></a>
+
+## 💻 客户端怎么选
 
 _按设备平台找客户端。_
 
-_相关：[导入订阅](#import)、[线路与协议名词](#terms)_
+<sub>↪ 相关：[导入订阅](#import)、[线路与协议名词](#terms)</sub>
 
 | 平台 | 客户端 | 一句话 |
 | --- | --- | --- |
@@ -198,11 +219,13 @@ _相关：[导入订阅](#import)、[线路与协议名词](#terms)_
 先按设备平台找对应项目，再检查服务给出的订阅格式与所用客户端是否匹配，不把名称相近当作兼容保证。mihomo是处理代理连接的内核，Clash Verge Rev、FlClash与CMFA是使用它的图形客户端，不能将内核版本和界面版本互换。需要继续核对Clash系项目，可查看[Clash客户端与订阅资料](https://www.jichangyyds.com/topics/clash/)，再按相应项目说明选文件。
 
 <a id="terms"></a>
-## 线路与协议名词
+<a id="线路与协议名词"></a>
+
+## 🔤 线路与协议名词
 
 _线路与协议名词，只讲定义。_
 
-_相关：[客户端怎么选](#clients)、[实测数据](#tests)_
+<sub>↪ 相关：[客户端怎么选](#clients)、[实测数据](#tests)</sub>
 
 | 名词 | 一句话定义 |
 | --- | --- |
@@ -221,21 +244,25 @@ _相关：[客户端怎么选](#clients)、[实测数据](#tests)_
 
 路径属于线路架构，协议是客户端与服务器约定的传输方式，两类名称应分别核对，继续阅读[专线、中转与直连的架构区别](https://www.jichangyyds.com/blog/iplc-iepl-zhongzhuan-zhilian/)。
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="import"></a>
-## 订阅链接怎么导入
+<a id="订阅链接怎么导入"></a>
+
+## 📥 订阅链接怎么导入
 
 _三种常用客户端怎么导入订阅链接。_
 
-_相关：[订阅口径](#subcaliber)、[订阅链接排行榜](#sub)_
+<sub>↪ 相关：[订阅口径](#subcaliber)、[订阅链接排行榜](#sub)</sub>
 
 订阅链接应按账号凭据保管，不向他人转发。开始前核对服务是否提供订阅、是否支持所选客户端；未提供订阅时，以下导入路径不适用。
 
-### Clash Verge Rev
+<a id="clash-verge-rev"></a>
+
+### 🖥️ Clash Verge Rev
 
 1. 从服务的用户中心取得Clash格式的“你的订阅链接”，先核对格式，不把通用订阅当作同一内容。
 2. 打开“订阅（Profiles）”页面，粘贴“你的订阅链接”并导入，查看是否出现对应配置，再继续启用。
@@ -245,7 +272,9 @@ _相关：[订阅口径](#subcaliber)、[订阅链接排行榜](#sub)_
 
 对应说明：[Clash格式订阅的取得、导入与启用](https://www.jichangyyds.com/blog/clash-daoru-dingyue-jiaocheng/)。
 
-### Shadowrocket
+<a id="shadowrocket"></a>
+
+### 🚀 Shadowrocket
 
 1. 先查服务是否支持Shadowrocket及其订阅格式，不把购买客户端等同于已经获得代理服务或节点。
 2. 从对应入口复制“你的订阅链接”，确认是给Shadowrocket的格式，不把Clash的YAML订阅直接当作同一链接。
@@ -255,7 +284,9 @@ _相关：[订阅口径](#subcaliber)、[订阅链接排行榜](#sub)_
 
 继续核对：[Shadowrocket订阅格式与使用准备](https://www.jichangyyds.com/blog/shadowrocket-jichang-tuijian/)。
 
-### v2rayN
+<a id="v2rayn"></a>
+
+### 🪟 v2rayN
 
 1. 查看服务是否单列v2rayN或v2rayNG订阅入口，并核对相应协议支持，先确认客户端与服务提供的内容匹配。
 2. 取得v2ray格式的“你的订阅链接”，不要拿Clash的YAML链接代替，也不要把订阅内容当作节点由客户端自行提供。
@@ -267,17 +298,19 @@ _相关：[订阅口径](#subcaliber)、[订阅链接排行榜](#sub)_
 
 需要先理解链接由谁提供及怎样保管，可读[订阅链接排行榜：哪些品牌提供订阅链接](https://www.jichangyyds.com/dingyue/)。
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="tests"></a>
-## 晚高峰实测数据（16 家）
+<a id="晚高峰实测数据16-家"></a>
+
+## 📊 晚高峰实测数据（16 家）
 
 _本站晚高峰实测数据与读法。_
 
-_相关：[机场清单](#list)、[线路与协议名词](#terms)_
+<sub>↪ 相关：[机场清单](#list)、[线路与协议名词](#terms)</sub>
 
 **865 个节点**，采集于 2026-07-19 至 07-21 每晚 21:00–22:00（工作日晚高峰）。
 
@@ -325,23 +358,27 @@ _相关：[机场清单](#list)、[线路与协议名词](#terms)_
 完整数据（含日本 / 新加坡 / 美国 / 台湾 / 韩国 / 英国 / 德国各地区、以及流媒体与 AI 解锁矩阵）
 见各品牌档案页。
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="list"></a>
-## 在营机场清单
+<a id="在营机场清单"></a>
+
+## 🗂️ 在营机场清单
 
 _按价格档位列出在营机场；标签含义见目录上方图例。_
 
-_相关：[订阅链接排行榜](#sub)、[跑路名单](#risk)_
+<sub>↪ 相关：[订阅链接排行榜](#sub)、[跑路名单](#risk)</sub>
 
 
-### 低价走量（7 家）
+<a id="低价走量7-家"></a>
+
+### 🟢 低价走量（7 家）
 
 | 机场品牌 | 最低月付 | 优惠码 | 用码后 | 下一步 | 标签 |
-| --- | --- | --- | --- | --- | --- |
+| :--- | ---: | :---: | ---: | :--- | :--- |
 | [edgenova](https://www.jichangyyds.com/brands/edgenova/) | ¥15 | `EN888` | —— | [查看档案](https://www.jichangyyds.com/brands/edgenova/) · [去购买](https://www.jichangyyds.com/go/edgenova/) | `实测` |
 | [可信云](https://www.jichangyyds.com/brands/kexinyun/) | ¥15 | `KEXIN85` | **¥12.75** | [查看档案](https://www.jichangyyds.com/brands/kexinyun/) · [去购买](https://www.jichangyyds.com/go/kexinyun/) | `实测` |
 | [快狸](https://www.jichangyyds.com/brands/kuaili/) | ¥15 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/kuaili/) · [去购买](https://www.jichangyyds.com/go/kuaili/) | `实测` |
@@ -356,10 +393,12 @@ _相关：[订阅链接排行榜](#sub)、[跑路名单](#risk)_
 >
 > ⚠️ **光年梯**：该机场 2026-04-09 公告已关闭通用订阅链接、暂不支持第三方开源客户端（Clash / v2rayN / Shadowrocket 等），需改用其自研客户端，登录识别码为 guangnianti。截至 2026-07-31 本站复核，未见解除该限制的新公告。如果你依赖第三方客户端，下单前请先向其客服确认订阅链接是否已恢复。
 
-### 主流性价比（10 家）
+<a id="主流性价比10-家"></a>
+
+### 🔵 主流性价比（10 家）
 
 | 机场品牌 | 最低月付 | 优惠码 | 用码后 | 下一步 | 标签 |
-| --- | --- | --- | --- | --- | --- |
+| :--- | ---: | :---: | ---: | :--- | :--- |
 | [无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/) ⚠️ | ¥19 | `wuyou666` | —— | [查看档案](https://www.jichangyyds.com/brands/wuyoulianjie/) · [去购买](https://www.jichangyyds.com/go/wuyoulianjie/) |  |
 | [唯兔云](https://www.jichangyyds.com/brands/weituyun/) | ¥19.9 | `rabbit` | **¥17.91** | [查看档案](https://www.jichangyyds.com/brands/weituyun/) · [去购买](https://www.jichangyyds.com/go/weituyun/) | `实测` |
 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) ⚠️ | ¥19.9 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/pinhaolian/) · [去购买](https://www.jichangyyds.com/go/pinhaolian/) | `订阅` `新收录` |
@@ -381,10 +420,12 @@ _相关：[订阅链接排行榜](#sub)、[跑路名单](#risk)_
 >
 > ⚠️ **U1S1** 的折后价有适用条件：U1S1 是**新人特惠** 85 折，老用户不适用；官方注明「96 年包不适用」
 
-### 高价专线档（19 家）
+<a id="高价专线档19-家"></a>
+
+### 🟣 高价专线档（19 家）
 
 | 机场品牌 | 最低月付 | 优惠码 | 用码后 | 下一步 | 标签 |
-| --- | --- | --- | --- | --- | --- |
+| :--- | ---: | :---: | ---: | :--- | :--- |
 | [大佬云](https://www.jichangyyds.com/brands/dalaoyun/) | ¥23 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/dalaoyun/) · [去购买](https://www.jichangyyds.com/go/dalaoyun/) | `新收录` |
 | [环球梯](https://www.jichangyyds.com/brands/huanqiuti/) | ¥23 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/huanqiuti/) · [去购买](https://www.jichangyyds.com/go/huanqiuti/) | `新收录` |
 | [神行加速](https://www.jichangyyds.com/brands/shenxingjiasu/) | ¥23 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/shenxingjiasu/) · [去购买](https://www.jichangyyds.com/go/shenxingjiasu/) | `新收录` |
@@ -409,17 +450,19 @@ _相关：[订阅链接排行榜](#sub)、[跑路名单](#risk)_
 >
 > ⚠️ **极速Cloud**：全站套餐节点倍率 10 倍：官网标称 1000G 实际折合 100G，表中按折合值展示（折合数字为运营方标注）。运营方明示无退款、禁止 BT 下载；新人 100G 体验 ¥15 仅限新人且只支持月付。推广入口落到裸 IP，IP 变更或被封时链接会断；线路与覆盖地区均为运营方自述，本站未核实。
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="sub"></a>
-## 订阅链接排行榜
+<a id="订阅链接排行榜"></a>
+
+## 🔗 订阅链接排行榜
 
 _已确认提供订阅链接的外部品牌。_
 
-_相关：[订阅口径](#subcaliber)、[导入订阅](#import)_
+<sub>↪ 相关：[订阅口径](#subcaliber)、[导入订阅](#import)</sub>
 
 想把节点导入 Clash、Shadowrocket 这类第三方客户端，要先确认商家给不给订阅链接。下面只列已经确认「提供订阅链接」的外部品牌：
 
@@ -432,17 +475,19 @@ _相关：[订阅口径](#subcaliber)、[导入订阅](#import)_
 
 排序是编辑决定的，含合作关系，不是按价格、速度或打分算出来的；本页没有测速，也没有评分。完整排行与依据：[订阅链接排行榜](https://www.jichangyyds.com/dingyue/)。
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="subcaliber"></a>
-## 订阅链接口径汇总
+<a id="订阅链接口径汇总"></a>
+
+## 🧾 订阅链接口径汇总
 
 _各品牌订阅链接口径一览。_
 
-_相关：[订阅链接排行榜](#sub)、[客户端怎么选](#clients)_
+<sub>↪ 相关：[订阅链接排行榜](#sub)、[客户端怎么选](#clients)</sub>
 
 Clash、Shadowrocket、v2rayN 这类第三方客户端要靠「订阅链接」导入节点。不是每家机场都给订阅链接，买之前先看这一张：
 
@@ -451,12 +496,19 @@ Clash、Shadowrocket、v2rayN 这类第三方客户端要靠「订阅链接」�
 | 支持第三方客户端，订阅链接向商家领取 | [跨界云](https://www.jichangyyds.com/brands/kuajieyun/) |
 | 提供订阅链接 | [拼好连](https://www.jichangyyds.com/brands/pinhaolian/) |
 | 只能用官方自研客户端 | 暂无 |
-| 不提供订阅链接 | [微风网络](https://www.jichangyyds.com/brands/weifengwangluo/)、[飞猫云](https://www.jichangyyds.com/brands/feimaoyun/)、[暮光加速](https://www.jichangyyds.com/brands/muguang/)、[大佬云](https://www.jichangyyds.com/brands/dalaoyun/)、[闪跃](https://www.jichangyyds.com/brands/shanyue/)、[Firefly](https://www.jichangyyds.com/brands/firefly/)、[无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/)、[灵猫网络](https://www.jichangyyds.com/brands/lingmao/)、[一翻云](https://www.jichangyyds.com/brands/yifanyun/)、[星岛梦](https://www.jichangyyds.com/brands/xingdaomeng/)、[光速云](https://www.jichangyyds.com/brands/guangsuyun/)、[二猫云](https://www.jichangyyds.com/brands/ermaoyun/)、[全球云](https://www.jichangyyds.com/brands/quanqiuyun/)、[唯兔云](https://www.jichangyyds.com/brands/weituyun/)、[U1S1](https://www.jichangyyds.com/brands/u1s1/)、[极连云](https://www.jichangyyds.com/brands/jilianyun/)、[光年梯](https://www.jichangyyds.com/brands/guangnianti/)、[edgenova](https://www.jichangyyds.com/brands/edgenova/)、[可信云](https://www.jichangyyds.com/brands/kexinyun/)、[快狸](https://www.jichangyyds.com/brands/kuaili/)、[sogo云](https://www.jichangyyds.com/brands/sogoyun/)、[速界](https://www.jichangyyds.com/brands/sujie/)、[宇宙云](https://www.jichangyyds.com/brands/yuzhouyun/)、[FlyV](https://www.jichangyyds.com/brands/flyv/)、[梯子云](https://www.jichangyyds.com/brands/tiziyun/)、[浪网](https://www.jichangyyds.com/brands/langwang/)、[灵动云](https://www.jichangyyds.com/brands/lingdongyun/)、[隐形人](https://www.jichangyyds.com/brands/yinxingren/)、[榴莲云](https://www.jichangyyds.com/brands/liulianyun/)、[闪电鼠](https://www.jichangyyds.com/brands/shandianshu/)、[环球梯](https://www.jichangyyds.com/brands/huanqiuti/)、[神行加速](https://www.jichangyyds.com/brands/shenxingjiasu/)、[云界线](https://www.jichangyyds.com/brands/yunjiexian/) |
+| 不提供订阅链接 | 名单见表下（点开） |
 | 暂未确认 | [极速Cloud](https://www.jichangyyds.com/brands/jisucloud/) |
+
+<details>
+<summary>不提供订阅链接的品牌（33 家，点开查看）</summary>
+
+[微风网络](https://www.jichangyyds.com/brands/weifengwangluo/)、[飞猫云](https://www.jichangyyds.com/brands/feimaoyun/)、[暮光加速](https://www.jichangyyds.com/brands/muguang/)、[大佬云](https://www.jichangyyds.com/brands/dalaoyun/)、[闪跃](https://www.jichangyyds.com/brands/shanyue/)、[Firefly](https://www.jichangyyds.com/brands/firefly/)、[无忧链接](https://www.jichangyyds.com/brands/wuyoulianjie/)、[灵猫网络](https://www.jichangyyds.com/brands/lingmao/)、[一翻云](https://www.jichangyyds.com/brands/yifanyun/)、[星岛梦](https://www.jichangyyds.com/brands/xingdaomeng/)、[光速云](https://www.jichangyyds.com/brands/guangsuyun/)、[二猫云](https://www.jichangyyds.com/brands/ermaoyun/)、[全球云](https://www.jichangyyds.com/brands/quanqiuyun/)、[唯兔云](https://www.jichangyyds.com/brands/weituyun/)、[U1S1](https://www.jichangyyds.com/brands/u1s1/)、[极连云](https://www.jichangyyds.com/brands/jilianyun/)、[光年梯](https://www.jichangyyds.com/brands/guangnianti/)、[edgenova](https://www.jichangyyds.com/brands/edgenova/)、[可信云](https://www.jichangyyds.com/brands/kexinyun/)、[快狸](https://www.jichangyyds.com/brands/kuaili/)、[sogo云](https://www.jichangyyds.com/brands/sogoyun/)、[速界](https://www.jichangyyds.com/brands/sujie/)、[宇宙云](https://www.jichangyyds.com/brands/yuzhouyun/)、[FlyV](https://www.jichangyyds.com/brands/flyv/)、[梯子云](https://www.jichangyyds.com/brands/tiziyun/)、[浪网](https://www.jichangyyds.com/brands/langwang/)、[灵动云](https://www.jichangyyds.com/brands/lingdongyun/)、[隐形人](https://www.jichangyyds.com/brands/yinxingren/)、[榴莲云](https://www.jichangyyds.com/brands/liulianyun/)、[闪电鼠](https://www.jichangyyds.com/brands/shandianshu/)、[环球梯](https://www.jichangyyds.com/brands/huanqiuti/)、[神行加速](https://www.jichangyyds.com/brands/shenxingjiasu/)、[云界线](https://www.jichangyyds.com/brands/yunjiexian/)
+
+</details>
 
 口径随商家调整，下单前以官网和客服答复为准；完整依据见 [订阅链接排行榜](https://www.jichangyyds.com/dingyue/)。
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
@@ -467,7 +519,7 @@ Clash、Shadowrocket、v2rayN 这类第三方客户端要靠「订阅链接」�
 
 _已停止运营或跑路的名单，附公开出处。_
 
-_相关：[买前核对](#checklist)、[机场清单](#list)_
+<sub>↪ 相关：[买前核对](#checklist)、[机场清单](#list)</sub>
 
 以下品牌**据社区反映**已停止运营或长期无法访问，本站因此不提供任何跳转入口。
 如果你搜到某篇老文章还在推荐它们，**付款前请先自行核实官网是否仍可访问**。
@@ -483,7 +535,9 @@ _相关：[买前核对](#checklist)、[机场清单](#list)_
 见 [怎么判断一家机场会不会跑路](https://www.jichangyyds.com/blog/ruhe-panduan-jichang-paolu/)
 与 [已跑路机场名单与避坑指南](https://www.jichangyyds.com/scam/)。
 
-### 更正记录（2 条）
+<a id="更正记录2-条"></a>
+
+### 📝 更正记录（2 条）
 
 本站曾把以下品牌列入上面的名单，后经复核确认有误，**已移出**。
 不删掉这段、而是公开留着，是因为公开指控过就该公开更正——
@@ -494,17 +548,19 @@ _相关：[买前核对](#checklist)、[机场清单](#list)_
 | 库洛米 Kuromi | 2026-07-23 | 采集时官网返回 HTTP 429（请求过于频繁）。429 是服务端在正常响应、只是拒绝了高频探测，不等于站点不可达 —— 当时误读为不可达。经复核仍在运营，已移出。 |
 | XFLTD 养鸡场 | 2026-07-31 | 本站实际访问其官网，确认仍在正常运营，此前列入有误，已移出。触发复核的是本站 GitHub 仓库的一条用户留言 —— 但移除依据是官网核实结果，不是那条留言本身：名单的编辑权不能交给被指控方。 |
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="topics"></a>
-## 按需求分类的榜单
+<a id="按需求分类的榜单"></a>
+
+## 📚 按需求分类的榜单
 
 _按用途、客户端、场景分类的专题榜单。_
 
-_相关：[按用途速查](#pick)、[深度文章](#deep)_
+<sub>↪ 相关：[按用途速查](#pick)、[深度文章](#deep)</sub>
 
 <details>
 <summary>展开：按用途 / 客户端 / 场景分类的专题榜单</summary>
@@ -532,17 +588,19 @@ _相关：[按用途速查](#pick)、[深度文章](#deep)_
 
 </details>
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="deep"></a>
-## 深度文章
+<a id="深度文章"></a>
+
+## 📰 深度文章
 
 _入门、客户端、用途、避坑文章。_
 
-_相关：[客户端怎么选](#clients)、[买前核对](#checklist)_
+<sub>↪ 相关：[客户端怎么选](#clients)、[买前核对](#checklist)</sub>
 
 <details>
 <summary>展开：文章封面（11 篇）</summary>
@@ -576,17 +634,19 @@ _相关：[客户端怎么选](#clients)、[买前核对](#checklist)_
 - [机场报错排查：连不上 / 节点全红 / 订阅失效](https://www.jichangyyds.com/troubleshoot/)
 - [189 条机场长尾问答库](https://www.jichangyyds.com/faq/)
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
 <a id="notes"></a>
-## 关于数据
+<a id="关于数据"></a>
+
+## 📌 关于数据
 
 _数据口径、收入来源与更新说明。_
 
-_相关：[更新日志](#update)_
+<sub>↪ 相关：[更新日志](#update)</sub>
 
 - **价格**：来自各服务商公开的套餐页，取最低月付档位，以官网结算页为准。
 - **排序**：上面「在营机场清单」的三张档位表按公开价格升序。
@@ -600,57 +660,87 @@ _相关：[更新日志](#update)_
   这不影响我们标注风险与跑路名单——详见[收入来源公开说明](https://www.jichangyyds.com/about/)。
 
 <a id="faq"></a>
-## 常见问题
+<a id="常见问题"></a>
+
+## ❓ 常见问题
 
 _站内问答库的置顶问题。_
 
-_相关：[导入订阅](#import)、[跑路名单](#risk)_
+<sub>↪ 相关：[导入订阅](#import)、[跑路名单](#risk)</sub>
 
-**机场是什么？**
+<details open>
+<summary><b>机场是什么？</b></summary>
 
 机场是提供代理节点订阅服务的商家的俗称。你付费后拿到一条订阅链接，把它导入 Clash、Shadowrocket 这类客户端，客户端就会自动拉取商家维护的一批节点，用来访问境外网络。它卖的是节点资源和带宽，不是某一款软件。
 
-**机场和 VPN 有什么区别？**
+</details>
+
+<details>
+<summary><b>机场和 VPN 有什么区别？</b></summary>
 
 主要区别在协议和使用方式。传统 VPN 多用 IPSec、WireGuard 等协议接管整台设备的流量，客户端和服务端通常来自同一家；机场提供的是节点订阅，配合第三方客户端使用，可以按域名或地区做分流规则，灵活度更高，但需要自己配置客户端。
 
-**机场推荐应该看哪些因素？**
+</details>
+
+<details>
+<summary><b>机场推荐应该看哪些因素？</b></summary>
 
 优先看四项：线路类型与晚高峰稳定性、节点地区覆盖是否匹配你的用途、套餐流量与倍率是否够用、商家运营时长与售后响应。价格只是最后的排序条件，一个便宜但晚上不能用的机场，实际成本反而更高。
 
-**新手怎么选择机场？**
+</details>
+
+<details>
+<summary><b>新手怎么选择机场？</b></summary>
 
 先明确用途和预算，再从月付小套餐开始试。用途决定地区和线路：只看网页和视频选常规中转即可，需要低延迟或办公才考虑专线。首次不要直接年付，用一个月观察晚高峰表现和客服响应，合适再续长期。
 
-**机场订阅链接怎么导入 Clash？**
+</details>
+
+<details>
+<summary><b>机场订阅链接怎么导入 Clash？</b></summary>
 
 打开 Clash 客户端的配置或订阅页面，选择新建配置文件并粘贴订阅链接，点击下载或更新即可生成节点列表。之后在代理页面选择节点组和具体节点，把系统代理开关打开。建议同时开启自动更新，避免节点变动后失效。
 
-**机场晚高峰卡怎么办？**
+</details>
+
+<details>
+<summary><b>机场晚高峰卡怎么办？</b></summary>
 
 先换节点和地区，把香港换成日本或新加坡等分流地区试试。其次改用专线或标注为高级线路的节点组。若整个机场在高峰期都不可用，说明超售严重，长期方案是更换到晚高峰表现更好的服务，而不是反复重连。
 
-**专线机场是什么意思？**
+</details>
+
+<details>
+<summary><b>专线机场是什么意思？</b></summary>
 
 专线机场指主力节点走运营商专用线路而非公共互联网出口，常见形式是 IPLC 或 IEPL。这类线路带宽有保障、跨境路径固定，晚高峰波动明显更小。代价是成本高，套餐价格和流量倍率通常都高于普通机场。
 
-**怎么判断机场会不会跑路？**
+</details>
+
+<details>
+<summary><b>怎么判断机场会不会跑路？</b></summary>
 
 没有办法完全预判，只能看概率信号：运营年限、公告与故障沟通是否透明、是否长期大幅低于成本价促销、是否频繁更换域名却不通知。风险控制比预测更有效，即控制付费周期并保留备用订阅。
 
+</details>
+
 完整问答库：[189 条机场长尾问答](https://www.jichangyyds.com/faq/)
 
-**[⬆ 回到目录](#toc)**
+<p align="right"><a href="#toc">⬆ 回到目录</a></p>
 
 
 ---
 
-## 免责声明
+<a id="免责声明"></a>
+
+## ⚖️ 免责声明
 
 本仓库为第三方信息整理，不提供任何代理或网络服务，也不销售任何订阅。
 信息可能存在滞后，请自行核实。请遵守你所在地区的法律法规。
 
-## 更正与反馈
+<a id="更正与反馈"></a>
+
+## ✉️ 更正与反馈
 
 发现价格有误、某家已恢复运营、或有新的跑路案例？欢迎提 Issue。
 **我们宁可错删也不漏标**——少推荐一家的损失，远小于让读者踩一次坑。
