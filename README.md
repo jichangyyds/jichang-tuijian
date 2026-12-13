@@ -53,6 +53,11 @@ _这一节记录本版相对上一版的变化。_
 
 <sub>↪ 相关：[编辑推荐位](#top)、[机场清单](#list)</sub>
 
+**2026-12-13 更新**
+
+- edgenova、速界的优惠码从清单里删掉：两个码是节点故障补偿码，仅限续费用户、限时 2 个月，新用户用不了。价格与购买链接不变。
+- 新增 1 篇文章：[便宜机场推荐：最低月付 ¥15～18 的几家和下单前要算的账](docs/pianyi-jichang-tuijian.md)。
+
 **2026-12-05 价格核对**（核对范围：清单与推荐位里的最低月付、优惠码、用码后价格，与本站价格记录逐行比对；没有逐家重开官网，实测数据没有重测）：
 
 - 跨界云最低月付 ¥20 → **¥23.9**（本站 2026-12-02 记录），`kuajie` 券后 ¥16.00 → **¥19.12**，从主流性价比档移到高价专线档。
@@ -379,18 +384,14 @@ _按价格档位列出在营机场；标签含义见目录上方图例。_
 
 | 机场品牌 | 最低月付 | 优惠码 | 用码后 | 下一步 | 标签 |
 | :--- | ---: | :---: | ---: | :--- | :--- |
-| [edgenova](https://www.jichangyyds.com/brands/edgenova/) | ¥15 | `EN888` | —— | [查看档案](https://www.jichangyyds.com/brands/edgenova/) · [去购买](https://www.jichangyyds.com/go/edgenova/) | `实测` |
+| [edgenova](https://www.jichangyyds.com/brands/edgenova/) | ¥15 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/edgenova/) · [去购买](https://www.jichangyyds.com/go/edgenova/) | `实测` |
 | [可信云](https://www.jichangyyds.com/brands/kexinyun/) | ¥15 | `KEXIN85` | **¥12.75** | [查看档案](https://www.jichangyyds.com/brands/kexinyun/) · [去购买](https://www.jichangyyds.com/go/kexinyun/) | `实测` |
 | [快狸](https://www.jichangyyds.com/brands/kuaili/) | ¥15 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/kuaili/) · [去购买](https://www.jichangyyds.com/go/kuaili/) | `实测` |
-| [速界](https://www.jichangyyds.com/brands/sujie/) | ¥15 | `sj888` | —— | [查看档案](https://www.jichangyyds.com/brands/sujie/) · [去购买](https://www.jichangyyds.com/go/sujie/) | `实测` |
+| [速界](https://www.jichangyyds.com/brands/sujie/) | ¥15 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/sujie/) · [去购买](https://www.jichangyyds.com/go/sujie/) | `实测` |
 | [光速云](https://www.jichangyyds.com/brands/guangsuyun/) | ¥17 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/guangsuyun/) · [去购买](https://www.jichangyyds.com/go/guangsuyun/) | `实测` |
 | [极连云](https://www.jichangyyds.com/brands/jilianyun/) | ¥18 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/jilianyun/) · [去购买](https://www.jichangyyds.com/go/jilianyun/) | `实测` |
 | [光年梯](https://www.jichangyyds.com/brands/guangnianti/) ⚠️ | ¥18 | 无 | —— | [查看档案](https://www.jichangyyds.com/brands/guangnianti/) · [去购买](https://www.jichangyyds.com/go/guangnianti/) | `实测` |
 
-> ⚠️ **edgenova** 的折后价有适用条件：EN888 是节点故障补偿码，**仅限续费用户**，且官方标明限时 2 个月，新用户不适用
->
-> ⚠️ **速界** 的折后价有适用条件：sj888 是节点故障补偿码，**仅限续费用户**，且官方标明限时 2 个月，新用户不适用
->
 > ⚠️ **光年梯**：该机场 2026-04-09 公告已关闭通用订阅链接、暂不支持第三方开源客户端（Clash / v2rayN / Shadowrocket 等），需改用其自研客户端，登录识别码为 guangnianti。截至 2026-07-31 本站复核，未见解除该限制的新公告。如果你依赖第三方客户端，下单前请先向其客服确认订阅链接是否已恢复。
 
 <a id="主流性价比10-家"></a>
